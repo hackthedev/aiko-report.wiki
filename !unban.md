@@ -1,1 +1,1 @@
-The `!unban` command is like the `!ban` command. It is only available to [Admins](https://github.com/hackthedev/aiko-report/wiki/Admin-List) and was implemented to unban users who behave like they should.
+Der `!unban` Befehl ist das gleiche wie der `!ban` Befehl, somit auch nur für [Admins](https://github.com/hackthedev/aiko-report/wiki/Admin-List). Der Befehl wird verwendet um global gebannte Nutzer wieder zu entbannen
