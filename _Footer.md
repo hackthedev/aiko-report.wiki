@@ -1,1 +1,1 @@
-Hosted by AdSoleWare.com
+Provided by AdSoleWare.com
