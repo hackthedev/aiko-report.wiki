@@ -1,1 +1,2 @@
-`!submit` is used for submitting new words. It will display a link to this GitHub Repo's Issue Page. There you can [create a new issue](https://github.com/hackthedev/aiko-report/issues) and use labels like `submit` for words. How submissions are processed is stated [here](https://github.com/hackthedev/aiko-report#how-do-i-submit-a-new-word)
+Der `!submit` Befehl kann verwendet werden um neue Wörter einzureichen, Bugs zu melden oder um neue Features zu bitten. In Discord wird Aiko einen Link posten der dich [hier](https://github.com/hackthedev/aiko-report/issues) hin bringt. 
+
