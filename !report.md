@@ -1,1 +1,1 @@
-In order for the `!report` command to properly work you will need to create a new role named `Team`. Without this, Aiko will complain about why the role is not setup yet. After the role is created, Aiko will mention the role, therefore everyone assigned to the role will get a ping about the report.
+Um den `!report` Befehl zu nutzen muss auf dem Server eine Rolle Namens `Team` existieren. Ohne dieser Rolle wird sich Aiko beschweren. Diese Rolle kann dann z.B. ein Moderator bekommen, sodass dieser einen "ping" bekommt sobald jemand `!report` schreibt.
