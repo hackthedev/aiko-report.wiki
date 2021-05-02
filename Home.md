@@ -1,3 +1,3 @@
-Welcome to the aiko-report wiki!
+Willkommen zum Aiko Wiki!
 
-I'm going to document everything about the bot in here. This will include usage as well as "initial setup". If you have any questions or found some mistakes, [create a new issue](https://github.com/hackthedev/aiko-report/issues). 
+In dieser Dokumentation werden alle Befehle gelistet und erklärt sowie wichtige Informationen. Wenn du jemals einen Fehler findest, [erstelle hier einen Report](https://github.com/hackthedev/aiko-report/issues). Um den Bot zu verwenden, [klicke hier](https://discord.com/api/oauth2/authorize?client_id=833308261871910964&permissions=8&scope=bot)
