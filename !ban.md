@@ -1,1 +1,3 @@
-The `!ban` command is an admin tool. Only admins can use it to <b>globally</b> ban users from all Discord Servers they're connected to. Because of this powerful tool, I decided to only allow access to this command to only a few people. It is implemented to permanently keep trollers etc out and make discord a better, <b>safer</b> place.
+The `!ban` command is an admin tool. Only admins can use it to <b>globally</b> ban users from all Discord Servers they're connected to (as long as Aiko is present on this server too). Because of this powerful tool, I decided to only allow access to this command to only a few people. It is implemented to permanently keep trollers etc out and make discord a better, <b>safer</b> place.
+
+[Who are those admins?](https://github.com/hackthedev/aiko-report/wiki/Admin-List)
