@@ -1,3 +1,1 @@
-The `!ban` command is an admin tool. Only admins can use it to <b>globally</b> ban users from all Discord Servers they're connected to (as long as Aiko is present on this server too). Because of this powerful tool, I decided to only allow access to this command to only a few people. It is implemented to permanently keep trollers etc out and make discord a better, <b>safer</b> place.
-
-[Who are those admins?](https://github.com/hackthedev/aiko-report/wiki/Admin-List)
+Der `!ban` Befehl ist nur für sehr wenige Personen verfügbar. Das hat den Grund da es sich um ein globales Bann-System handelt und wir dieses mächtige Tool vor Missbrauch schützen wollen. Wenn du jemanden global bannen lassen möchtest, solltest du [das hier lesen](https://github.com/hackthedev/aiko-report/wiki/Admin-List).
