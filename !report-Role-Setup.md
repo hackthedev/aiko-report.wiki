@@ -1,0 +1,1 @@
+In order for the `!report` command to properly work you will need to create a new role named `Team`. Without this, Aiko will complain about why the role is not setup yet. After the role is created, Aiko will mention the role, therefore everyone assigned to the role will get a ping about the report.
