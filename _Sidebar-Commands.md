@@ -1,1 +1,1 @@
-A list of all commands
+Commands
