@@ -1,0 +1,1 @@
+The `!unban` command is like the `!ban` command. It is only available to [Admins](https://github.com/hackthedev/aiko-report/wiki/Admin-List) and was implemented to unban users who behave like they should.
