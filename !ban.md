@@ -1,0 +1,1 @@
+The `!ban` command is an admin tool. Only admins can use it to <b>globally</b> ban users from all Discord Servers they're connected to. Because of this powerful tool, I decided to only allow access to this command to only a few people. It is implemented to permanently keep trollers etc out and make discord a better, <b>safer</b> place.
