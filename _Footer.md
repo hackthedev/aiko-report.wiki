@@ -1,1 +1,1 @@
-Provided by AdSoleWare.com
+Coded by Marcel Schalk - Hosted by AdSoleWare.com
